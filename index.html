@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Result System</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- PDF LIBRARY -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>🎓 Student Result Management System</h1>
+
+  <!-- ================= TABLE INPUT ================= -->
+  <div class="form">
+    <input type="text" id="name" placeholder="Name">
+    <input type="number" id="math" placeholder="Math">
+    <input type="number" id="science" placeholder="Science">
+    <input type="number" id="english" placeholder="English">
+    <input type="text" id="year" placeholder="Academic Year">
+
+    <button onclick="addStudent()">Add Student</button>
+  </div>
+
+  <!-- TABLE -->
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Math</th>
+        <th>Science</th>
+        <th>English</th>
+        <th>Total</th>
+        <th>%</th>
+        <th>Grade</th>
+        <th>Status</th>
+        <th>Certificate</th>
+      </tr>
+    </thead>
+
+    <tbody id="studentTable"></tbody>
+  </table>
+
+  <hr>
+
+  <!-- ================= CERTIFICATE ================= -->
+  <h2>📜 Certificate Preview</h2>
+
+  <div id="certificate" class="certificate">
+    <h2>🎓 STUDENT CERTIFICATE</h2>
+
+    <p><b>Name:</b> <span id="c_name"></span></p>
+    <p><b>Academic Year:</b> <span id="c_year"></span></p>
+
+    <p><b>Math:</b> <span id="c_math"></span></p>
+    <p><b>Science:</b> <span id="c_science"></span></p>
+    <p><b>English:</b> <span id="c_english"></span></p>
+
+    <p><b>Total:</b> <span id="c_total"></span></p>
+    <p><b>Percentage:</b> <span id="c_percent"></span>%</p>
+
+    <p><b>Status:</b> <span id="c_status"></span></p>
+
+    <div class="sign">
+      <p>Principal Signature: ____________</p>
+    </div>
+  </div>
+
+  <button onclick="downloadPDF()">Download Certificate</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
